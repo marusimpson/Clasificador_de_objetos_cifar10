@@ -1,1 +1,0 @@
-# Clasificador_de_objetos_cifar10
